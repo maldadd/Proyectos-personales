@@ -121,7 +121,7 @@ while True:
         else:
             Estado =":("
             ganancia = "¡No se rinda!"
-        print(f"""
+        print(fr"""
                               .-------.
                               |{Estado:<7}|
                   ____________|_______|____________
